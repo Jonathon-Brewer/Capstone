@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #A8BBAA;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+}
+nav{
+    text-align: center;
+    padding: 12px;
+    background-color: #355B3B;
+}
+nav a:hover {
+    background-color: #243F59;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto 0;
+}
+video {
+    max-width: 100%;
+    height: auto;
+}
+iframe {
+    max-width: 100%;
+}
+h1 {
+    font-weight: bold;
+}
+h2 {
+     color: #243F59;
+}
+ul,
+ol {
+    text-align: left;
+    width: fit-content;
+    margin: 0 auto;
+}
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #243F59;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+button:hover {
+    background-color: #6FAF6A;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@media (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 8px;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    body {
+        font-size: 0.95rem;
+    }
+
+}
+/* Show and Hide buttons */
+.toggle-button,
+#closeAllButton{
+    background-color: #243F59;
+    color: #F5D76E;
+    border: 2px solid #243F59;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+/* Button hover effect */
+.toggle-button:hover,
+#closeAllButton:hover {
+    background-color: #6faf6a;
+    color: white;
+    border-color: #F5D76E;
+}
+/*Keyboard accesability*/
+.toggle-button:focus-visible,
+#closeAllButton:focus-visible {
+    outline: 3px solid #F5D76E;
+    outline-offset: 3px;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+
+        <nav>
+            | <a href="index.html">Home</a> |
+            <a href="about.html">About Me</a> |
+            <a href="projects.html">Projects</a> |
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contact Information</h2>
+
+        <p>Email: <a href="mailto:jonabrewer@my.lonestar.edu">Jonathon Brewer</a></p>
+
+        <section>
+            <h2>Contact Form</h2>
+
+            <form id="contactForm" action="#" method="POST">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <small id="nameError"></small>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea><br>
+                <small id="messageError"></small>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+        <h2> My Location</h2>
+
+        <p>I am located in the Liberty,Tx area</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8213.225771849515!2d-94.79435395904434!3d30.058767470897145!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1790195195825!5m2!1sen!2sus"
+         width="600" 
+         height="450" 
+         style="border:0;" 
+         allowfullscreen="" 
+         loading="lazy" 
+         referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+    </main>
+
+    <nav>
+        | <a href="index.html">Return Home</a> |
+    </nav>
+
+</body>
+
+</html>

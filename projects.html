@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <h1>Welcome to My Project Portfolio</h1>
+    <h2>Hi, my name is Jonathon Brewer</h2>
+
+    <nav>
+        | <a href="index.html">Home</a> |
+        <a href="about.html">About Me</a> |
+        <a href="contact.html">Contact Me</a> |
+    </nav>
+    <section>
+    <button type="button" class="toggle-button"
+        aria-expanded="false"
+        aria-controls="introAudioDetails"
+        data-show-text="Hey Listen!"
+        data-hide-text="That's all !">
+        Introduction
+    </button>
+    <div id="introAudioDetails" hidden>
+        <audio controls>
+            <source src="Projects.m4a" type="audio/mp4">
+            Your browser does not support audio.
+        </audio>
+    </div>
+</section>
+
+    <main>
+        <p>
+            I'm a student at the moment and want to put my best foot forward.
+            Below is my GitHub, where I will post my projects as I complete them.
+        </p>
+        | <a href="https://github.com/linkbrewe-Portfolio" target="_blank">
+    Visit My GitHub Profile
+    </a> |
+        <section class="project-item">
+        <h2>Portfolio Tour Current</h2>
+
+        <button type="button" class="toggle-button"
+            aria-expanded="false" 
+            aria-controls="currentVideoDetails"
+            data-show-text="Show Video"
+            data-hide-text="Hide Video">
+            Show Video
+        </button>
+
+        <div id="currentVideoDetails" hidden>
+            <p>This video provides a tour of a previous iteration of my portfolio website</p>
+            <video controls width="500">
+                <source src="Module_7_Vid.mp4" type="video/mp4">
+            </video>
+
+        </div>
+    </section>
+    <section class="project-item">
+        <h2>Portfolio Tour 1</h2>
+
+        <button type="button" class="toggle-button"
+            aria-expanded="false" 
+            aria-controls="videoDetails"
+            data-show-text="Show Video"
+            data-hide-text="Hide Video">
+            Show Video
+        </button>
+
+        <div id="videoDetails" hidden>
+            <p>This video provides a tour of my original portfolio website.</p>
+            <video controls width="500">
+                <source src="module 3 vid.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>
+    <section class="project-item">
+        <h2>Portfolio Tour 2</h2>
+
+        <button type="button" class="toggle-button"
+            aria-expanded="false" 
+            aria-controls="module6VideoDetails"
+            data-show-text="Show Video"
+            data-hide-text="Hide Video">
+            Show Video
+        </button>
+
+        <div id="module6VideoDetails" hidden>
+            <p>This video provides a tour of a previous iteration of my portfolio website</p>
+            <video controls width="500">
+                <source src="Module_6_Vid.mp4" type="video/mp4">
+            </video>
+
+        </div>
+    </section>
+    <button type="button" id="closeAllButton">
+        Close All
+    </button>
+
+
+    </main>
+    <nav>
+        | <a href="index.html">Return Home</a> |
+    </nav>
+
+</body>
+
+</html>
